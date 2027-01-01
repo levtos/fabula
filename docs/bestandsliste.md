@@ -102,7 +102,7 @@ Auftrag: control#85. Noch kein Lastenheft.
 | S3 | TV aus nach 45 min Schlaf, Warnung, verlängerbar | Apply, LH R24 | S – bis Somnus kann, übergangsweise wie heute |
 | S6 | Handkorrektur der Lautstärke oder Bewegung im Flur setzt die 45 Minuten neu | control#79 | S |
 | S7 | Kurzer TV-Aussetzer löscht die Frist nicht | apply#53 | S |
-| S8 | Was geht beim Ablauf aus: nur TV oder auch Apple TV und Denon? | apply#53 | ? |
+| S8 | Beim Ablauf gehen die Medien aus (TV, Apple TV, Denon), nicht nur der TV | Somnus §8, Entscheidung 26.10.2026 | S |
 | S4 | Wecken: leise starten, hochfahren | Apply, LH R23 | S |
 | S5 | Licht beim Fernsehen und Spielen | Luma §5.3 | L |
 
